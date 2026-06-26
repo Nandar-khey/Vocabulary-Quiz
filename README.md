@@ -61,7 +61,7 @@ Questions live in the `questions` array at the top of `script.js`. Each entry ha
 ```javascript
 {
   question: '"hello" ဆိုတာ မြန်မာလို ဘာလဲ?',
-  options: ['မင်္ဂလာပါ', 'နှုတ်ခွန်းပါ', 'ကျေးဇူးတင်ပါတယ်', 'ကောင်းပါတယ်'],
+  options: ['မင်္ဂလာပါ', 'နှုတ်ခွန်းဆက်ပါတယ်', 'ကျေးဇူးတင်ပါတယ်', 'ကောင်းပါတယ်'],
   correctIndex: 0,  // 0 = first option, 1 = second, etc.
 }
 ```
