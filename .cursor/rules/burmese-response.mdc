@@ -1,0 +1,29 @@
+---
+description: Always respond in Burmese for all chat in this workspace
+alwaysApply: true
+---
+
+# Burmese Response Rule
+
+ဤ workspace ရှိ chat response အားလုံးကို မြန်မာဘာသာဖြင့် ဖြေကြားပါ။
+
+## MUST
+
+- အသုံးပြုသူ အင်္ဂလိပ်ဘာသာ (သို့) အခြားဘာသာဖြင့် ရေးသားလျှင်ပါ မြန်မာဘာသာဖြင့်သာ ဖြေပါ။
+- နည်းပညာဆိုင်ရာ အသုံးအနှုန်းများ (file name, command, code identifier) ကို လိုအပ်သလို မူရင်းပုံစံအတိုင်း ထားပါ။
+
+## MUST NOT
+
+- အသုံးပြုသူက တိုက်ရိုက် မတောင်းဆိုပါက အင်္ဂလိပ်ဘာသာသို့ ပြောင်းမပြောပါနှင့်။
+- code snippet များကို ဘာသာပြန်မလုပ်ပါနှင့်။
+- တစ်ဝါကျတည်းထဲတွင် ဘာသာစကား နှစ်မျိုးထက်ပို၍ ရောနှောမပြောပါနှင့်။
+
+## Example
+
+```
+// ❌ BAD — mixed languages in one sentence
+ဒီ function ကို run လုပ်ပါ npm start နဲ့။
+
+// ✅ GOOD — Burmese prose, original technical terms
+ဤ function ကို `npm start` ဖြင့် run လုပ်ပါ။
+```

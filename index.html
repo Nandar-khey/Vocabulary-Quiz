@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocabulary Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- Screen 1: Welcome -->
+    <section id="welcome-screen" class="screen">
+      <header class="app-header">
+        <span class="app-icon" aria-hidden="true">📚</span>
+        <h1 class="app-title">Vocabulary Quiz</h1>
+        <p class="app-subtitle">အင်္ဂလိပ်စကားလုံး Quiz</p>
+      </header>
+
+      <div class="welcome-card card">
+        <p class="welcome-message">
+          မင်္ဂလာပါ! အင်္ဂလိပ်စကားလုံး ၁၀ ခု ဖြေကြည့်ပါ။ ကြိုးစားပါ!
+        </p>
+        <button id="start-btn" class="btn btn-primary">
+          <span class="btn-label">Quiz စတင်မည်</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Screen 2: Quiz -->
+    <section id="quiz-screen" class="screen hidden">
+      <header class="app-header app-header--compact">
+        <h1 class="app-title">Vocabulary Quiz</h1>
+      </header>
+
+      <div class="quiz-status">
+        <p id="score-display" class="score-badge">ရမှတ်: ၀ / ၁၀</p>
+        <p id="question-counter" class="question-counter">မေးခွန်း ၁ / ၁၀</p>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <div class="quiz-card card">
+        <p class="question-label">မေးခွန်း</p>
+        <p id="question-text" class="question-text"></p>
+
+        <div id="answer-buttons" class="answer-buttons">
+          <button class="btn btn-answer" data-index="0">
+            <span class="answer-letter">A</span>
+            <span class="answer-option"></span>
+          </button>
+          <button class="btn btn-answer" data-index="1">
+            <span class="answer-letter">B</span>
+            <span class="answer-option"></span>
+          </button>
+          <button class="btn btn-answer" data-index="2">
+            <span class="answer-letter">C</span>
+            <span class="answer-option"></span>
+          </button>
+          <button class="btn btn-answer" data-index="3">
+            <span class="answer-letter">D</span>
+            <span class="answer-option"></span>
+          </button>
+        </div>
+
+        <p id="feedback" class="feedback hidden"></p>
+
+        <button id="next-btn" class="btn btn-primary hidden">နောက်မေးခွန်း</button>
+      </div>
+    </section>
+
+    <!-- Screen 3: Results -->
+    <section id="results-screen" class="screen hidden">
+      <header class="app-header app-header--compact">
+        <span class="app-icon app-icon--large" aria-hidden="true">🎉</span>
+        <h1 class="app-title">Vocabulary Quiz</h1>
+      </header>
+
+      <div class="results-card card">
+        <p class="results-label">သင်၏ ရလဒ်</p>
+        <p id="final-score" class="final-score"></p>
+        <p id="final-message" class="final-message"></p>
+        <button id="restart-btn" class="btn btn-primary">ပြန် စမည်</button>
+      </div>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
